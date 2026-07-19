@@ -1,0 +1,44 @@
+.categories {
+  padding: 80px 0;
+  background: #fff;
+}
+
+.categories .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.cat-card {
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cat-card:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.cat-card img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.cat-card h3 {
+  font-size: 18px;
+  color: #1e293b;
+}

@@ -1,0 +1,53 @@
+.how-it-works {
+  padding: 80px 0;
+  background: #f1f5f9;
+}
+
+.how-it-works .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.steps-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.step-item {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.step-number {
+  font-size: 32px;
+  font-weight: 800;
+  color: #facc15;
+  opacity: 0.5;
+}
+
+.step-info h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.step-info p {
+  color: #64748b;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .step-item {
+    width: 100%;
+  }
+}
