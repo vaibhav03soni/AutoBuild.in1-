@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Share2, MessageCircle, Gavel, Smartphone } from 'lucide-react';
-import logo from '../assets/autobulider logo.png';
+import logo from '../assets/namelogo.png';
 
 const Footer = () => {
     return ( <
@@ -18,48 +18,36 @@ const Footer = () => {
         div >
         <
         div style = {
-            { marginBottom: '24px' }
+            { marginBottom: '32px' }
         } >
         <
         Link to = "/"
         style = {
-            { display: 'center', alignItems: 'center', textDecoration: 'none' }
+            { display: 'flex', alignItems: 'center', gap: '0px', textDecoration: 'none' }
         } >
         <
         img src = { logo }
-        alt = "AutoBuild.in Logo"
+        alt = "UTOBidder.in Logo"
         style = {
             { height: '40px', width: 'auto', objectFit: 'contain' }
         }
         onError = {
             (e) => {
-                e.target.src = "/logo192.png";
-                e.target.onerror = () => {
-                    e.target.style.display = 'none';
-                    e.target.nextSibling.style.display = 'flex';
-                };
+                e.target.style.display = 'none';
             }
         }
         /> <
         div style = {
-            { display: 'none', alignItems: 'center', gap: '0.75rem' }
+            { display: 'flex', alignItems: 'center', gap: '0' }
         } >
         <
-        div style = {
-            { backgroundColor: '#facc15', width: '32px', height: '32px', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center' }
-        } >
-        <
-        Gavel size = { 18 }
-        color = "#0f172a" / >
-        <
-        /div> <
         span style = {
-            { fontSize: '1.5rem', fontWeight: '800', letterSpacing: '-0.025em', color: '#fff' }
+            { fontSize: '2rem', fontWeight: '800', letterSpacing: '-0.025em', color: '#fff' }
         } >
         <
         span style = {
             { color: '#facc15' }
-        } > auto < /span>build.in < /
+        } > < /span>UTOBidder.in< /
         span > <
         /div> < /
         Link > <
@@ -187,7 +175,7 @@ const Footer = () => {
         Mail size = { 20 }
         color = "#facc15" / >
         <
-        span > support@autobuild.in < /span> < /
+        span > support@autobidder.in < /span> < /
         div > <
         div style = {
             { display: 'flex', gap: '12px', color: '#94a3b8', fontSize: '0.9375rem', fontWeight: '500' }
@@ -209,7 +197,7 @@ const Footer = () => {
         <
         p style = {
             { color: '#64748b', fontSize: '0.875rem', fontWeight: '600' }
-        } > ©2026 autobuild.in.All rights reserved. <
+        } > ©2026 autobidder.in.All rights reserved. <
         /p> <
         div style = {
             { display: 'flex', gap: '24px', color: '#64748b', fontSize: '0.875rem', fontWeight: '600' }
