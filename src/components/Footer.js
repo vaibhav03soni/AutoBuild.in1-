@@ -187,7 +187,7 @@ const Footer = () => {
         Mail size = { 20 }
         color = "#facc15" / >
         <
-        span > support @autobuild.in < /span> < /
+        span > support@autobuild.in < /span> < /
         div > <
         div style = {
             { display: 'flex', gap: '12px', color: '#94a3b8', fontSize: '0.9375rem', fontWeight: '500' }

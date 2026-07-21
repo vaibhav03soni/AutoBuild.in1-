@@ -1,0 +1,6 @@
+- [ ] Save the provided image as `src/assets/logo.png` and `public/logo.png`
+- [ ] Update `src/components/Header.js` to use the new logo path
+- [ ] Update `src/components/Footer.js` to use the new logo path
+- [ ] Delete the old logo `src/assets/autobulider logo.png`
+- [ ] Update `public/index.html` favicon link
+- [ ] Update `public/manifest.json` icons
