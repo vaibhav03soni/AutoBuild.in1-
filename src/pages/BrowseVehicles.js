@@ -6,14 +6,14 @@ import Partners from '../components/Partners';
 import { Search, Filter } from 'lucide-react';
 
 const vehicleInventory = [
-    { id: 1, brand: 'Toyota', model: 'Innova Crysta', year: 2019, price: '₹18,50,000', image: 'https://images.unsplash.com/photo-1612036784538-9fd1d9b1b6e5?auto=format&fit=crop&q=80&w=800' },
-    { id: 2, brand: 'Honda', model: 'City', year: 2020, price: '₹11,20,000', image: 'https://images.unsplash.com/photo-1597391921923-18f96f786cd6?auto=format&fit=crop&q=80&w=800' },
-    { id: 3, brand: 'Hyundai', model: 'Creta', year: 2021, price: '₹13,80,000', image: 'https://images.unsplash.com/photo-1571607380920-195281d0a81f?auto=format&fit=crop&q=80&w=800' },
-    { id: 4, brand: 'Tata Motors', model: 'Nexon', year: 2022, price: '₹10,60,000', image: 'https://images.unsplash.com/photo-1618651918718-a7f63fda5d3b?auto=format&fit=crop&q=80&w=800' },
-    { id: 5, brand: 'Mahindra', model: 'Thar', year: 2020, price: '₹14,20,000', image: 'https://images.unsplash.com/photo-1601050693183-d17f021d8f79?auto=format&fit=crop&q=80&w=800' },
-    { id: 6, brand: 'Maruti Suzuki', model: 'Swift', year: 2021, price: '₹6,20,000', image: 'https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&q=80&w=800' },
-    { id: 7, brand: 'Kia', model: 'Seltos', year: 2021, price: '₹13,50,000', image: 'https://images.unsplash.com/photo-1602968644903-bf4218d7934f?auto=format&fit=crop&q=80&w=800' },
-    { id: 8, brand: 'MG Motor', model: 'Hector', year: 2020, price: '₹15,90,000', image: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=800' },
+    { id: 1, brand: 'Toyota', model: 'Innova Crysta', year: 2019, price: '₹18,50,000', image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800' },
+    { id: 2, brand: 'Honda', model: 'City', year: 2020, price: '₹11,20,000', image: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=800' },
+    { id: 3, brand: 'Hyundai', model: 'Creta', year: 2021, price: '₹13,80,000', image: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c3d9?auto=format&fit=crop&q=80&w=800' },
+    { id: 4, brand: 'Tata Motors', model: 'Nexon', year: 2022, price: '₹10,60,000', image: 'https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&q=80&w=800' },
+    { id: 5, brand: 'Mahindra', model: 'Thar', year: 2020, price: '₹14,20,000', image: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=800' },
+    { id: 6, brand: 'Maruti Suzuki', model: 'Swift', year: 2021, price: '₹6,20,000', image: 'https://images.unsplash.com/photo-1541443131876-44b03de101c5?auto=format&fit=crop&q=80&w=800' },
+    { id: 7, brand: 'Kia', model: 'Seltos', year: 2021, price: '₹13,50,000', image: 'https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&q=80&w=800' },
+    { id: 8, brand: 'MG Motor', model: 'Hector', year: 2020, price: '₹15,90,000', image: 'https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&q=80&w=800' },
 ];
 
 const BrowseVehicles = () => {

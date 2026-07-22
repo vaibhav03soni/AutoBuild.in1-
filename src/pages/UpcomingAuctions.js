@@ -4,9 +4,9 @@ import Footer from '../components/Footer';
 import { Calendar, Clock, MapPin } from 'lucide-react';
 
 const upcoming = [
-  { id: 101, name: "2022 Range Rover Velar", start: "Tomorrow, 10:00 AM", location: "Indore", image: "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=400" },
-  { id: 102, name: "2023 Audi Q5 Sportback", start: "25 Oct, 02:00 PM", location: "Bhopal", image: "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=400" },
-  { id: 103, name: "2021 Mercedes-Benz GLC", start: "26 Oct, 11:00 AM", location: "Indore", image: "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=400" },
+  { id: 101, name: "2022 Range Rover Velar", start: "Tomorrow, 10:00 AM", location: "Indore", image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=800" },
+  { id: 102, name: "2023 Audi Q5 Sportback", start: "25 Oct, 02:00 PM", location: "Bhopal", image: "https://images.unsplash.com/photo-1541443131876-44b03de101c5?auto=format&fit=crop&q=80&w=800" },
+  { id: 103, name: "2021 Mercedes-Benz GLC", start: "26 Oct, 11:00 AM", location: "Indore", image: "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&q=80&w=800" },
 ];
 
 const UpcomingAuctions = () => {

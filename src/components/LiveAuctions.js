@@ -16,7 +16,7 @@ const auctions = [
   {
     id: 2,
     name: "2022 BMW M4 Competition",
-    image: "https://images.unsplash.com/photo-1603577372384-39345300162a?auto=format&fit=crop&q=80&w=800",
+    image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=800",
     price: "₹85.0L",
     currentBid: "₹72.9L",
     location: "Mumbai, MH",

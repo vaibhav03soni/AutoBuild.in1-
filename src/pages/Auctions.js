@@ -5,10 +5,10 @@ import { Car, Zap, Shield, Search } from 'lucide-react';
 import '../styles/Auctions.css';
 
 const cars = [
-  { id: 1, name: 'Mahindra Thar (2018)', price: '9,30,100', image: 'https://images.unsplash.com/photo-1626379616459-b2ce1d9decbc?auto=format&fit=crop&q=80&w=400', type: 'SUV', fuel: 'Diesel', transmission: 'Manual' },
-  { id: 2, name: 'Maruti Baleno (2020)', price: '6,50,000', image: 'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&q=80&w=400', type: 'Hatchback', fuel: 'Petrol', transmission: 'Manual' },
-  { id: 3, name: 'Hyundai Verna (2019)', price: '8,75,000', image: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=400', type: 'Sedan', fuel: 'Petrol', transmission: 'Automatic' },
-  { id: 4, name: 'Tata Nexon EV (2021)', price: '12,40,000', image: 'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=400', type: 'Electric', fuel: 'Electric', transmission: 'Automatic' },
+  { id: 1, name: 'Mahindra Thar (2018)', price: '9,30,100', image: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=400', type: 'SUV', fuel: 'Diesel', transmission: 'Manual' },
+  { id: 2, name: 'Maruti Baleno (2020)', price: '6,50,000', image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=400', type: 'Hatchback', fuel: 'Petrol', transmission: 'Manual' },
+  { id: 3, name: 'Hyundai Verna (2019)', price: '8,75,000', image: 'https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&q=80&w=400', type: 'Sedan', fuel: 'Petrol', transmission: 'Automatic' },
+  { id: 4, name: 'Tata Nexon EV (2021)', price: '12,40,000', image: 'https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&q=80&w=400', type: 'Electric', fuel: 'Electric', transmission: 'Automatic' },
 ];
 
 const Auctions = () => {

@@ -59,7 +59,7 @@ const UrgentSell = () => {
 
         <div style={{background: '#fff', borderRadius: '24px', overflow: 'hidden', boxShadow: '0 10px 15px -3px rgba(0,0,0,0.1)', border: '1px solid #e2e8f0'}}>
            <div style={{position: 'relative', height: '280px'}}>
-             <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=600" alt="Mahindra Thar" style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+             <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=600" alt="Mahindra Thar" style={{width: '100%', height: '100%', objectFit: 'cover'}} />
              <div style={{position: 'absolute', top: '15px', left: '15px', display: 'flex', gap: '10px'}}>
                 <div style={{background: 'rgba(15, 23, 42, 0.8)', color: '#fff', padding: '4px 12px', borderRadius: '8px', fontSize: '12px', display: 'flex', alignItems: 'center', gap: '5px'}}>
                    <MapPin size={14} /> Indore

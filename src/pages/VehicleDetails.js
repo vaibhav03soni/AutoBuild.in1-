@@ -11,7 +11,13 @@ const VehicleDetails = () => {
           <div className="container">
             <h1 className="section-title">Vehicle <span className="highlight">Details</span></h1>
             <div style={{marginTop: '50px', display: 'grid', gridTemplateColumns: '1.5fr 1fr', gap: '40px'}}>
-              <div style={{background: '#eee', height: '400px', borderRadius: '20px'}}></div>
+              <div style={{height: '400px', borderRadius: '20px', overflow: 'hidden'}}>
+                <img
+                  src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=1000"
+                  alt="Mahindra Thar 2023"
+                  style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                />
+              </div>
               <div>
                 <h2>Mahindra Thar 2023</h2>
                 <p style={{fontSize: '24px', fontWeight: 'bold', color: '#facc15', margin: '20px 0'}}>₹15,00,000</p>

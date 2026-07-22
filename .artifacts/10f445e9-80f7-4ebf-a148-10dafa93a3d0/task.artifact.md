@@ -1,0 +1,8 @@
+- [x] Fix images in `VehicleDetails.js`
+- [x] Fix images in `UpcomingAuctions.js`
+- [x] Fix images in `Auctions.js`
+- [x] Fix images in `BrowseVehicles.js`
+- [x] Fix images in `LiveAuctions.js`
+- [x] Fix images in `Categories.js`
+- [x] Fix images in `UrgentSell.js`
+- [x] Final verification
