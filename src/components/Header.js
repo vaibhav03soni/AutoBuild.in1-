@@ -54,7 +54,7 @@ const Header = () => {
         } >
         <
         img src = { logo }
-        alt = "AutoBuild.in Logo"
+        alt = "AutoBidder.in Logo"
         className = "header-logo"
         style = {
             { height: '45px', width: 'auto', objectFit: 'contain' }
@@ -96,7 +96,7 @@ const Header = () => {
         <
         span style = {
             { color: '#facc15' }
-        } > auto < /span>build.in < /
+        } > auto < /span>bidder.in < /
         span > <
         /div> < /
         Link >

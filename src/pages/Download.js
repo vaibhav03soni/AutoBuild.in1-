@@ -11,7 +11,7 @@ const Download = () => {
       <div style={{ padding: '100px 0 60px', background: '#f8fafc' }} className="download-hero-section">
         <div className="container" style={{ textAlign: 'center' }}>
           <h1 style={{ fontSize: 'clamp(32px, 5vw, 42px)', fontWeight: '800', marginBottom: '20px', color: '#1e293b' }}>
-            Get the <span className="highlight" style={{ color: '#facc15' }}>autobuild.in</span> App
+            Get the <span className="highlight" style={{ color: '#facc15' }}>autobidder.in</span> App
           </h1>
           <p style={{ color: '#64748b', fontSize: '1.125rem', marginBottom: '48px', maxWidth: '600px', margin: '0 auto' }}>
             The best way to participate in live auctions, track your bids, and sell your car on the go.
@@ -53,7 +53,7 @@ const Download = () => {
             maxWidth: '400px'
           }}>
              <h3 style={{ fontSize: '20px', fontWeight: '800', marginBottom: '20px' }}>Or Scan QR Code</h3>
-             <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://autobuild.in" alt="QR Code" style={{ borderRadius: '12px', maxWidth: '100%', height: 'auto' }} />
+             <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://autobidder.in" alt="QR Code" style={{ borderRadius: '12px', maxWidth: '100%', height: 'auto' }} />
              <p style={{ marginTop: '15px', color: '#64748b', fontSize: '14px' }}>Point your camera at the QR code</p>
           </div>
         </div>

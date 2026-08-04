@@ -3,9 +3,9 @@ import { ChevronDown, ChevronUp } from 'lucide-react';
 
 const faqs = [
   { question: 'How do I participate in an auction?', answer: 'To participate, you need to register and complete your KYC. Once verified, you can browse live auctions and place bids in real-time.' },
-  { question: 'What is Auto Bid technology?', answer: 'Auto Bid allows you to set the maximum price you are willing to pay for a vehicle. Our AI system will then automatically place incremental bids on your behalf to keep you in the lead, up to your specified limit.' },
-  { question: 'Are the vehicles inspected?', answer: 'Yes, every vehicle listed on autobuild.in undergoes a rigorous 200-point inspection by certified experts.' },
-  { question: 'How do I get paid for my car?', answer: 'Once an auction is successfully completed and the buyer pays, we facilitate the secure transfer of funds directly to your bank account.' }
+  { question: 'What is Auto Bid technology?', answer: 'Auto Bid technology allows you to set your maximum bid amount in advance. The system automatically places bids on your behalf, only as needed, up to your selected limit. This helps you stay competitive without having to monitor the auction continuously.' },
+  { question: 'Are the vehicles inspected?', answer: 'Vehicle details, photographs, and available inspection information are provided to help buyers make informed decisions. Buyers should carefully review the listing information and complete any additional inspection they consider necessary before placing a bid.' },
+  { question: 'How do I get paid for my car?', answer: "After your vehicle is sold and the transaction is completed according to AutoBidder's process, the payment is processed through the applicable payment method. You can track the status of your sale and payment from your account." }
 ];
 
 const FAQ = () => {

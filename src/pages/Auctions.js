@@ -1,7 +1,7 @@
 import React from 'react';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
-import { Car, Zap, Shield, Search } from 'lucide-react';
+import { Car, Zap } from 'lucide-react';
 import '../styles/Auctions.css';
 
 const cars = [

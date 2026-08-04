@@ -1,6 +1,6 @@
 {
-  "short_name": "AutoBuild",
-  "name": "AutoBuild.in - Vehicle Auction Platform",
+  "short_name": "AutoBidder",
+  "name": "AutoBidder.in - Vehicle Auction Platform",
   "icons": [
     {
       "src": "favicon.ico",

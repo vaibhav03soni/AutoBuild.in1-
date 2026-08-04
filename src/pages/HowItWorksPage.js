@@ -12,7 +12,7 @@ const HowItWorksPage = () => {
       <section className="hiw-hero">
         <div className="container">
           <h1>How It Works</h1>
-          <p>Transparent, Secure, and Automated. Discover how autobuild.in is revolutionizing the used car market.</p>
+          <p>Transparent, Secure, and Automated. Discover how autobidder.in is revolutionizing the used car market.</p>
         </div>
       </section>
 

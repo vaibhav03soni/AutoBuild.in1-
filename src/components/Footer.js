@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, Share2, MessageCircle, Gavel, Smartphone } from 'lucide-react';
+import { Mail, Phone, MapPin, Share2, MessageCircle, Smartphone } from 'lucide-react';
 import logo from '../assets/namelogo.png';
 
 const Footer = () => {
@@ -27,7 +27,7 @@ const Footer = () => {
         } >
         <
         img src = { logo }
-        alt = "UTOBidder.in Logo"
+        alt = "AutoBidder.in Logo"
         style = {
             { height: '40px', width: 'auto', objectFit: 'contain' }
         }
@@ -47,7 +47,7 @@ const Footer = () => {
         <
         span style = {
             { color: '#facc15' }
-        } > < /span>UTOBidder.in< /
+        } > < /span>AutoBidder.in< /
         span > <
         /div> < /
         Link > <
@@ -55,7 +55,7 @@ const Footer = () => {
         p style = {
             { color: '#94a3b8', fontSize: '0.9375rem', lineHeight: '1.7', marginBottom: '32px', fontWeight: '500' }
         } >
-        India 's premier marketplace for premium used vehicle auctions. We bring transparency and data-driven intelligence to every transaction. < /
+        India's premier marketplace for premium used vehicle auctions. We bring transparency and data-driven intelligence to every transaction. < /
         p > <
         div style = {
             { display: 'flex', gap: '16px' }
@@ -197,7 +197,7 @@ const Footer = () => {
         <
         p style = {
             { color: '#64748b', fontSize: '0.875rem', fontWeight: '600' }
-        } > ©2026 autobidder.in.All rights reserved. <
+        } > ©2026 autobidder.in. All rights reserved. <
         /p> <
         div style = {
             { display: 'flex', gap: '24px', color: '#64748b', fontSize: '0.875rem', fontWeight: '600' }

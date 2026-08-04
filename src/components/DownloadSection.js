@@ -18,7 +18,7 @@ const DownloadSection = () => {
         }} className="download-container">
           <div className="download-content">
             <h2 style={{ fontSize: 'clamp(28px, 4vw, 32px)', fontWeight: '900', marginBottom: '20px', color: '#0f172a', letterSpacing: '-0.02em' }}>
-              Download the <span className="highlight" style={{ color: '#facc15' }}>autobuild.in</span> App
+              Download the <span className="highlight" style={{ color: '#facc15' }}>autobidder.in</span> App
             </h2>
             <p style={{ color: '#64748b', fontSize: '1.125rem', marginBottom: '35px', lineHeight: '1.6', fontWeight: '500' }}>
               Take your car bidding experience to the next level. Get real-time notifications,
@@ -75,7 +75,7 @@ const DownloadSection = () => {
               boxShadow: '0 20px 40px rgba(0,0,0,0.08)',
               border: '1px solid #f1f5f9'
             }}>
-              <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://autobuild.in&color=0f172a" alt="QR Code" style={{ width: '150px', height: '150px' }} />
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://autobidder.in&color=0f172a" alt="QR Code" style={{ width: '150px', height: '150px' }} />
               <p style={{ marginTop: '16px', fontSize: '12px', fontWeight: '800', color: '#0f172a', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Scan to Download</p>
             </div>
           </div>

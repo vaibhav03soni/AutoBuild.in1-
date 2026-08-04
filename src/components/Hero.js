@@ -56,7 +56,7 @@ const Hero = () => {
         span style = {
             { display: 'flex', width: '8px', height: '8px', background: '#facc15', borderRadius: '50%' }
         } > < /span>
-        India 's #1 Car Bidding Platform < /
+        India's #1 Car Bidding Platform < /
         div > <
         h1 style = {
             {
@@ -86,8 +86,8 @@ const Hero = () => {
             }
         }
         className = "hero-description" >
-        Join the most transparent and AI - driven marketplace
-        for premium used cars in India.Buy or sell with confidence on autobuild.in. <
+        Join the most transparent and AI-driven marketplace
+        for premium used cars in India. Buy or sell with confidence on autobidder.in. <
         /p>
 
         <

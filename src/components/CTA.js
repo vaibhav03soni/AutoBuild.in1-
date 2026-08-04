@@ -29,7 +29,7 @@ const CTA = () => {
               Car is Just a <span style={{ color: '#facc15' }}>Bid Away</span>.
             </h2>
             <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '1.125rem', marginBottom: '40px', maxWidth: '480px', lineHeight: '1.7', fontWeight: '500' }} className="cta-description">
-              Join the most trusted car bidding community in India. Whether buying or selling, experience excellence with autobuild.in.
+              Join the most trusted car bidding community in India. Whether buying or selling, experience excellence with autobidder.in.
             </p>
 
             <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }} className="cta-actions">

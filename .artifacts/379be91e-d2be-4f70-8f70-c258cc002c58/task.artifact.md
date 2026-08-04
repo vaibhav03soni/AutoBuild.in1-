@@ -1,0 +1,20 @@
+- `[x]` Standardize branding and domain name (autobuild.in -> autobidder.in)
+    - `[x]` Update `public/index.html`
+    - `[x]` Update `public/manifest.json`
+    - `[x]` Update `src/components/Header.js`
+    - `[x]` Update `src/components/Footer.js` (including logo typo)
+    - `[x]` Update `src/components/DownloadSection.js`
+    - `[x]` Update `src/components/CTA.js`
+    - `[x]` Update `src/components/Hero.js`
+    - `[x]` Update `src/pages/` files (About, Contact, Download, FeaturesPage, HowItWorksPage, PrivacyPolicy, RefundPolicy, TermsConditions)
+- `[x]` Fix grammar, spacing, and punctuation
+    - `[x]` Remove spaces before punctuation (India 's, AI - driven, etc.)
+    - `[x]` Add spaces after periods (India. Buy, etc.)
+- `[x]` Complete FAQ answers in `src/components/FAQ.js`
+- `[x]` Clean up testimonials in `src/components/Testimonials.js`
+    - `[x]` Remove duplicate testimonial
+    - `[x]` Update corporate title to "Ford Motor Company"
+- `[x]` Quality Check
+    - `[x]` Run global search for old patterns
+    - `[x]` Run `npm run lint`
+    - `[x]` Run `npm run build`

@@ -70,7 +70,7 @@ const FeaturesPage = () => {
           <div className="container">
             <h1 style={{fontSize: '42px', marginBottom: '20px'}}>Platform <span className="highlight">Features</span></h1>
             <p style={{fontSize: '18px', color: '#64748b', maxWidth: '800px', margin: '0 auto'}}>
-              autobuild.in is packed with powerful tools to make your car buying and selling experience transparent, secure, and efficient.
+              autobidder.in is packed with powerful tools to make your car buying and selling experience transparent, secure, and efficient.
             </p>
           </div>
         </section>
